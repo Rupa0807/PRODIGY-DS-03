@@ -1,7 +1,7 @@
 # Prodigy InfoTech Task-3
 
 Build a prediction model using a decision tree algorithm based on customer and campaign features to predict whether a customer will subscribe to a term deposit (`y`).
-Dataset: `bank-full.csv` (semicolon-delimited, `;`)
+Dataset: `bank-full.csv`
 
 ## Dataset & Exploratory Data Analysis
 * **Shape & Structure:** 45,211 rows and 17 columns (7 integer columns, 10 string/categorical columns).
